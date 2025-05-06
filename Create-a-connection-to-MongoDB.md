@@ -1,6 +1,6 @@
 # Config.php
 
-## code
+## make a file for configuration to database
 ~
 <?php
 // config.php
